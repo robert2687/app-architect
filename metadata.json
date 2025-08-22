@@ -1,0 +1,5 @@
+{
+  "name": "CodeInsight Architect",
+  "description": "An AI-powered application for visualizing codebase architecture, structure, and relationships. It provides high-level overviews and deep-dives into code complexity, dependencies, and call graphs.",
+  "requestFramePermissions": []
+}
